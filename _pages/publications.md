@@ -19,6 +19,8 @@ _styles: >
 
 {% include bib_search.liquid %}
 
+<p class="text-muted"><small>* denotes equal contribution.</small></p>
+
 <section class="publication-section" aria-labelledby="working-papers-heading">
   <h1 id="working-papers-heading" class="post-title">Working Papers</h1>
 

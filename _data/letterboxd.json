@@ -40,38 +40,38 @@
   ],
   "recent": [
     {
-      "slug": "the-invite-2026",
-      "title": "The Invite (2026)",
-      "link": "https://letterboxd.com/n2theoah/film/the-invite-2026/",
-      "poster": "/assets/img/letterboxd/recent/the-invite-2026.jpg",
+      "slug": "the-hunger-games-sunrise-on-the-reaping",
+      "title": "The Hunger Games: Sunrise on the Reaping (2026)",
+      "link": "https://letterboxd.com/n2theoah/film/the-hunger-games-sunrise-on-the-reaping/",
+      "poster": "/assets/img/letterboxd/recent/the-hunger-games-sunrise-on-the-reaping.jpg",
+      "rating": "★★½",
+      "liked": false,
+      "reviewed": true
+    },
+    {
+      "slug": "the-only-living-pickpocket-in-new-york",
+      "title": "The Only Living Pickpocket in New York (2026)",
+      "link": "https://letterboxd.com/n2theoah/film/the-only-living-pickpocket-in-new-york/",
+      "poster": "/assets/img/letterboxd/recent/the-only-living-pickpocket-in-new-york.jpg",
       "rating": "★★★½",
       "liked": true,
       "reviewed": true
     },
     {
-      "slug": "your-mother-your-mother-your-mother",
-      "title": "Your Mother Your Mother Your Mother (2026)",
-      "link": "https://letterboxd.com/n2theoah/film/your-mother-your-mother-your-mother/",
-      "poster": "/assets/img/letterboxd/recent/your-mother-your-mother-your-mother.jpg",
+      "slug": "resident-evil-2026",
+      "title": "Resident Evil (2026)",
+      "link": "https://letterboxd.com/n2theoah/film/resident-evil-2026/",
+      "poster": "/assets/img/letterboxd/recent/resident-evil-2026.jpg",
+      "rating": "★★★",
+      "liked": true,
+      "reviewed": true
+    },
+    {
+      "slug": "primetime-2026",
+      "title": "Primetime (2026)",
+      "link": "https://letterboxd.com/n2theoah/film/primetime-2026/",
+      "poster": "/assets/img/letterboxd/recent/primetime-2026.jpg",
       "rating": "★★★★",
-      "liked": true,
-      "reviewed": true
-    },
-    {
-      "slug": "the-odyssey-2026",
-      "title": "The Odyssey (2026)",
-      "link": "https://letterboxd.com/n2theoah/film/the-odyssey-2026/1/",
-      "poster": "/assets/img/letterboxd/recent/the-odyssey-2026.jpg",
-      "rating": "★★★★½",
-      "liked": true,
-      "reviewed": true
-    },
-    {
-      "slug": "manhunter",
-      "title": "Manhunter (1986)",
-      "link": "https://letterboxd.com/n2theoah/film/manhunter/",
-      "poster": "/assets/img/letterboxd/recent/manhunter.jpg",
-      "rating": "★★★★★",
       "liked": true,
       "reviewed": true
     }
